@@ -1,6 +1,6 @@
 {
-  "ver": "1.38",
-  "url": "https://github.com/tt0145/xuexi-app/releases/download/v1.38/xuexi-1.38.apk",
-  "note": "新增：后台版本控制、安装包签名校验",
-  "blocked": []
+  "ver": "1.39",
+  "url": "https://github.com/tt0145/xuexi-app/releases/download/v1.39/xuexi-1.39.apk",
+  "note": "测试：旧版已停用",
+  "blocked": ["1.38"]
 }
