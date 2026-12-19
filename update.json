@@ -1,7 +1,1 @@
-{
-  "ver": "1.39",
-  "url": "https://github.com/tt0145/xuexi-app/releases/download/v1.39/xuexi-1.39.apk",
-  "note": "新增：后台版本控制、安装包签名校验",
-  "server": "https://downloads-barrel-schedules-extended.trycloudflare.com",
-  "blocked": []
-}
+{"note":"查字典拼音拼读优化、英语词典四线格与朗读修正","blocked":[],"url":"https://github.com/tt0145/xuexi-app/releases/download/v1.40/xuexi-1.40.apk","ver":"1.40","server":""}
