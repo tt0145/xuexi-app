@@ -1,6 +1,6 @@
 {
-  "ver": "1.39",
-  "url": "https://github.com/tt0145/xuexi-app/releases/download/v1.39/xuexi-1.39.apk",
-  "note": "测试：旧版已停用",
-  "blocked": ["1.38"]
+  "ver": "1.40",
+  "url": "https://github.com/tt0145/xuexi-app/releases/download/v1.40/xuexi-1.40.apk",
+  "note": "测试停用 1.39",
+  "blocked": ["1.39"]
 }
